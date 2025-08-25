@@ -6,3 +6,12 @@ npm run dev
 
 npm i react-router-dom axios
 
+// git commands to remember  for every project to push the local code to Github cloud repos:      
+
+
+git init
+git remote add origin URL
+git remote -v
+git add .
+git commit -m "Initial commit"
+git pull -u origin main
